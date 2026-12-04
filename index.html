@@ -1,0 +1,1220 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>长满浓密乌黑的芳草视频_自然生态纪录片_草原湿地影像</title>
+<meta name="description" content="长满浓密乌黑的芳草视频聚焦草原湿地自然影像，收录草原季相记录、湿地鸟类观察、牧区生活纪实与生态修复影像，适合自然爱好者与纪录片观众按季节与生境筛选观看。">
+<meta name="keywords" content="草原生态纪录片,湿地鸟类观察,牧区生活纪实,自然影像季相,生态修复记录">
+<style>
+:root{
+  --ink:#14231a;
+  --ink-soft:#3c5245;
+  --muted:#6b7f72;
+  --line:#d9e4dc;
+  --line-strong:#b9cdc0;
+  --bg:#f4f8f4;
+  --panel:#ffffff;
+  --panel-alt:#eef5ee;
+  --green:#1f6b45;
+  --green-deep:#12452c;
+  --green-soft:#dcece0;
+  --amber:#a86a1e;
+  --amber-soft:#f7ecd9;
+  --radius:12px;
+  --radius-sm:8px;
+  --shadow:0 1px 2px rgba(18,69,44,.06),0 8px 24px -12px rgba(18,69,44,.18);
+  --shadow-lg:0 2px 4px rgba(18,69,44,.06),0 18px 40px -20px rgba(18,69,44,.28);
+  --maxw:1360px;
+  --sticky-h:112px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--sticky-h) + 12px)}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;letter-spacing:.01em}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:4px}
+
+/* ============ 吸顶公告条 + 页头 ============ */
+.sticky-shell{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,244,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.notice-bar{
+  background:linear-gradient(90deg,var(--green-deep),#1c5c3b 60%,#2a7a52);
+  color:#eaf5ee;
+  font-size:13px;
+  letter-spacing:.02em;
+}
+.notice-inner{
+  max-width:var(--maxw);margin:0 auto;padding:7px 24px;
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+}
+.notice-tag{
+  background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap;
+}
+.notice-inner p{flex:1;min-width:200px;color:#e2f0e7}
+.notice-inner a{
+  white-space:nowrap;font-weight:600;color:#fff;
+  border-bottom:1px dashed rgba(255,255,255,.5);padding-bottom:1px;
+}
+.site-header{
+  max-width:var(--maxw);margin:0 auto;padding:12px 24px;
+  display:flex;align-items:center;gap:22px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.brand-mark{width:40px;height:40px;flex:none}
+.brand-text{display:flex;flex-direction:column;min-width:0}
+.brand-name{
+  font-size:17px;font-weight:800;letter-spacing:.02em;color:var(--green-deep);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;
+}
+.brand-sub{font-size:11px;color:var(--muted);letter-spacing:.16em;text-transform:uppercase}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.main-nav a{
+  padding:7px 11px;border-radius:6px;font-size:14px;color:var(--ink-soft);
+  font-weight:500;transition:background .18s,color .18s;
+}
+.main-nav a:hover{background:var(--green-soft);color:var(--green-deep)}
+.header-actions{display:flex;align-items:center;gap:10px}
+.search-box{
+  display:flex;align-items:center;gap:6px;background:#fff;
+  border:1px solid var(--line-strong);border-radius:999px;
+  padding:5px 6px 5px 13px;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;width:150px;font-size:13.5px;color:var(--ink);
+}
+.search-box input::placeholder{color:#94a89b}
+.search-box button{
+  border:0;background:var(--green);color:#fff;border-radius:999px;
+  padding:5px 14px;font-size:13px;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--green-deep)}
+.btn-ghost{
+  border:1px solid var(--line-strong);background:#fff;border-radius:999px;
+  padding:7px 16px;font-size:13.5px;font-weight:600;color:var(--green-deep);
+  cursor:pointer;white-space:nowrap;
+}
+.btn-ghost:hover{background:var(--green-soft);border-color:var(--green)}
+
+/* ============ 布局 ============ */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.layout{
+  display:grid;
+  grid-template-columns:200px minmax(0,1fr) 268px;
+  gap:26px;
+  align-items:start;
+  padding:26px 0 8px;
+}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 340px at 82% -10%,rgba(31,107,69,.16),transparent 62%),
+    linear-gradient(160deg,#eaf4ec 0%,#f7fbf7 46%,#eef6ee 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:38px 24px 34px;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:34px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:.18em;color:var(--green);
+  font-weight:700;text-transform:uppercase;margin-bottom:14px;
+}
+.hero-eyebrow::before{content:"";width:26px;height:2px;background:var(--green);display:inline-block}
+h1.hero-title{
+  font-size:clamp(28px,3.6vw,44px);
+  line-height:1.24;color:var(--green-deep);
+  letter-spacing:-.01em;word-break:break-word;
+}
+.hero-desc{
+  margin-top:16px;font-size:15.5px;color:var(--ink-soft);max-width:38em;
+}
+.hero-meta{
+  display:flex;gap:22px;flex-wrap:wrap;margin-top:22px;
+  padding-top:18px;border-top:1px dashed var(--line-strong);
+}
+.hero-meta div{min-width:96px}
+.hero-meta strong{display:block;font-size:20px;color:var(--green-deep);font-weight:800}
+.hero-meta span{font-size:12.5px;color:var(--muted)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn-primary{
+  background:var(--green);color:#fff;border-radius:999px;
+  padding:11px 24px;font-weight:700;font-size:14.5px;
+  box-shadow:0 10px 22px -14px rgba(18,69,44,.9);
+  transition:transform .16s,background .16s;
+  display:inline-block;
+}
+.btn-primary:hover{background:var(--green-deep);transform:translateY(-1px)}
+.btn-outline{
+  border:1px solid var(--green);color:var(--green-deep);
+  border-radius:999px;padding:10px 22px;font-weight:600;font-size:14.5px;
+  transition:background .16s;display:inline-block;
+}
+.btn-outline:hover{background:var(--green-soft)}
+.hero-visual{position:relative}
+.hero-visual svg{width:100%;height:auto;display:block;border-radius:18px;box-shadow:var(--shadow-lg)}
+
+/* ============ 左频道栏 ============ */
+.side-left{position:sticky;top:calc(var(--sticky-h) + 16px)}
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;box-shadow:var(--shadow);
+}
+.side-title{
+  font-size:12px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--muted);font-weight:700;margin-bottom:12px;
+}
+.channel-list{display:flex;flex-direction:column;gap:2px}
+.channel-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:8px 10px;border-radius:7px;font-size:14px;color:var(--ink-soft);
+  font-weight:500;transition:background .16s,color .16s;
+}
+.channel-list a:hover{background:var(--panel-alt);color:var(--green-deep)}
+.channel-list a em{
+  font-style:normal;font-size:11.5px;color:var(--muted);
+  background:var(--panel-alt);border-radius:999px;padding:0 7px;line-height:18px;
+}
+.channel-list a.is-active{background:var(--green-soft);color:var(--green-deep);font-weight:700}
+.channel-list a.is-active em{background:#fff;color:var(--green)}
+
+/* ============ 主内容 ============ */
+.main-col{min-width:0;display:flex;flex-direction:column;gap:26px}
+.section{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px;box-shadow:var(--shadow);
+}
+.section-head{
+  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;
+  margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--line);
+}
+.section-head h2{
+  font-size:19px;color:var(--green-deep);letter-spacing:.01em;
+}
+.section-head h2 span{
+  font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.1em;
+  text-transform:uppercase;margin-left:8px;
+}
+.section-head .more{
+  margin-left:auto;font-size:13px;color:var(--green);font-weight:600;
+  border-bottom:1px solid var(--green-soft);
+}
+.section-head .more:hover{border-color:var(--green)}
+.lead-text{color:var(--ink-soft);font-size:15px}
+.lead-text p+p{margin-top:12px}
+.lead-text strong{color:var(--green-deep);font-weight:700}
+
+/* 精选卡片 */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:16px;
+}
+.media-card{
+  border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;
+  background:#fff;display:flex;flex-direction:column;
+  transition:box-shadow .18s,transform .18s,border-color .18s;
+}
+.media-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px);border-color:var(--line-strong)}
+.media-card figure{margin:0;position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-alt)}
+.media-card img{width:100%;height:100%;object-fit:cover}
+.badge{
+  position:absolute;left:9px;top:9px;
+  background:rgba(18,69,44,.86);color:#eaf5ee;font-size:11.5px;
+  padding:2px 9px;border-radius:999px;letter-spacing:.04em;backdrop-filter:blur(3px);
+}
+.media-body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.media-body h3{font-size:15px;color:var(--ink);line-height:1.45}
+.media-body .desc{font-size:13px;color:var(--ink-soft);line-height:1.7;flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  font-size:11.5px;color:var(--green-deep);background:var(--green-soft);
+  border-radius:5px;padding:2px 8px;white-space:nowrap;
+}
+.tag.amber{background:var(--amber-soft);color:var(--amber)}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:12px;color:var(--muted);border-top:1px dashed var(--line);padding-top:9px;
+}
+.card-foot b{color:var(--amber);font-weight:700}
+
+/* 动态列表 */
+.feed-list{display:flex;flex-direction:column}
+.feed-item{
+  display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;
+  align-items:center;padding:11px 0;border-bottom:1px dashed var(--line);
+}
+.feed-item:last-child{border-bottom:0;padding-bottom:0}
+.feed-item:first-child{padding-top:0}
+.feed-time{
+  font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;
+  border-left:2px solid var(--green-soft);padding-left:9px;line-height:1.5;
+}
+.feed-item h4{font-size:14.5px;font-weight:600;color:var(--ink)}
+.feed-item p{font-size:12.8px;color:var(--muted);margin-top:2px}
+.feed-item .feed-tag{
+  font-size:11.5px;color:var(--green-deep);background:var(--panel-alt);
+  border-radius:5px;padding:2px 9px;white-space:nowrap;
+}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:11px}
+.cat-item{
+  display:flex;flex-direction:column;gap:3px;
+  border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:12px 13px;background:linear-gradient(180deg,#fff,#f8fcf8);
+  transition:border-color .16s,box-shadow .16s;
+}
+.cat-item:hover{border-color:var(--green);box-shadow:var(--shadow)}
+.cat-item strong{font-size:14px;color:var(--green-deep)}
+.cat-item span{font-size:12px;color:var(--muted);line-height:1.55}
+
+/* 深度解析 */
+.deep h3{
+  font-size:15.5px;color:var(--green-deep);margin:18px 0 8px;
+  padding-left:11px;border-left:3px solid var(--green);
+}
+.deep h3:first-child{margin-top:0}
+.deep p{color:var(--ink-soft);font-size:14.6px;margin-bottom:9px}
+.deep ul.dotted{margin:8px 0 14px;padding-left:2px}
+.deep ul.dotted li{
+  position:relative;padding-left:18px;font-size:14.4px;color:var(--ink-soft);
+  margin-bottom:6px;
+}
+.deep ul.dotted li::before{
+  content:"";position:absolute;left:4px;top:.72em;width:6px;height:6px;
+  border-radius:50%;background:var(--green);opacity:.6;
+}
+
+/* 对照 / 步骤 */
+.compare{
+  display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px;
+}
+.compare-panel{
+  border:1px solid var(--line);border-radius:var(--radius-sm);padding:14px 15px;
+  background:var(--panel-alt);
+}
+.compare-panel h4{font-size:14px;color:var(--green-deep);margin-bottom:8px}
+.compare-panel li{font-size:13.2px;color:var(--ink-soft);padding-left:16px;position:relative;margin-bottom:5px}
+.compare-panel li::before{content:"›";position:absolute;left:3px;color:var(--green);font-weight:700}
+.steps{counter-reset:step;display:flex;flex-direction:column;gap:12px;margin-top:6px}
+.step{
+  display:grid;grid-template-columns:34px minmax(0,1fr);gap:13px;align-items:start;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:13px;font-weight:800;color:var(--green);
+  background:var(--green-soft);border-radius:8px;text-align:center;
+  line-height:30px;height:30px;
+}
+.step h4{font-size:14.4px;color:var(--ink);margin-bottom:3px}
+.step p{font-size:13.4px;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:9px}
+details{
+  border:1px solid var(--line);border-radius:var(--radius-sm);
+  background:#fff;overflow:hidden;
+}
+details[open]{border-color:var(--line-strong);background:#fbfdfb}
+summary{
+  cursor:pointer;list-style:none;padding:12px 15px;font-size:14.4px;font-weight:600;
+  color:var(--ink);display:flex;align-items:center;gap:10px;
+}
+summary::-webkit-details-marker{display:none}
+summary::before{
+  content:"+";flex:none;width:20px;height:20px;line-height:18px;text-align:center;
+  border-radius:5px;background:var(--green-soft);color:var(--green-deep);
+  font-weight:700;font-size:15px;
+}
+details[open] summary::before{content:"−"}
+.faq-answer{padding:0 15px 14px 45px;font-size:13.8px;color:var(--ink-soft)}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.comment{
+  border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px 14px;
+  background:#fdfefd;
+}
+.comment-top{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;
+  display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff;
+  background:var(--green);
+}
+.comment-top b{font-size:13px;color:var(--ink)}
+.comment-top time{font-size:11.5px;color:var(--muted);margin-left:auto}
+.comment p{font-size:13.2px;color:var(--ink-soft);line-height:1.68}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:13px}
+.news-item{
+  display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:start;
+}
+.news-item img{
+  width:112px;height:78px;object-fit:cover;border-radius:7px;
+  border:1px solid var(--line);background:var(--panel-alt);
+}
+.news-item h4{font-size:14.5px;color:var(--ink);margin-bottom:4px}
+.news-item .date{font-size:11.8px;color:var(--muted);letter-spacing:.03em}
+.news-item p{font-size:13px;color:var(--ink-soft);margin-top:4px}
+
+/* 相关推荐标签 */
+.reco-tags{display:flex;flex-wrap:wrap;gap:9px}
+.reco-tags a{
+  font-size:13px;color:var(--ink-soft);border:1px solid var(--line);
+  border-radius:999px;padding:5px 14px;background:#fff;
+  transition:all .16s;
+}
+.reco-tags a:hover{border-color:var(--green);color:var(--green-deep);background:var(--green-soft)}
+
+/* 榜单 */
+.rank-list{display:flex;flex-direction:column}
+.rank-item{
+  display:grid;grid-template-columns:26px minmax(0,1fr) 62px;gap:11px;align-items:center;
+  padding:9px 0;border-bottom:1px dashed var(--line);
+}
+.rank-item:last-child{border-bottom:0;padding-bottom:0}
+.rank-no{
+  font-size:13px;font-weight:800;color:var(--muted);text-align:center;
+  font-variant-numeric:tabular-nums;
+}
+.rank-item:nth-child(1) .rank-no{color:#b4761f}
+.rank-item:nth-child(2) .rank-no{color:#5f7a68}
+.rank-item:nth-child(3) .rank-no{color:#8a6b4a}
+.rank-item h4{font-size:14px;font-weight:600;color:var(--ink)}
+.rank-item small{font-size:11.8px;color:var(--muted);display:block;margin-top:1px}
+.rank-bar{
+  height:6px;border-radius:999px;background:var(--panel-alt);overflow:hidden;position:relative;
+}
+.rank-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--green),#4f9c73);border-radius:999px}
+
+/* ============ 右辅助栏 ============ */
+.side-right{display:flex;flex-direction:column;gap:18px;position:sticky;top:calc(var(--sticky-h) + 16px)}
+.aside-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;box-shadow:var(--shadow);
+}
+.aside-card h3{
+  font-size:13.5px;color:var(--green-deep);letter-spacing:.04em;
+  padding-bottom:9px;margin-bottom:10px;border-bottom:1px solid var(--line);
+}
+.toc-list{display:flex;flex-direction:column;gap:1px}
+.toc-list a{
+  font-size:13.2px;color:var(--ink-soft);padding:5px 8px;border-radius:6px;
+  display:flex;gap:7px;align-items:baseline;
+}
+.toc-list a:hover{background:var(--panel-alt);color:var(--green-deep)}
+.toc-list a::before{content:"·";color:var(--green);font-weight:800}
+.hot-list{display:flex;flex-direction:column;gap:9px}
+.hot-list a{display:flex;gap:9px;align-items:flex-start;font-size:13.2px;color:var(--ink-soft);line-height:1.5}
+.hot-list a:hover{color:var(--green-deep)}
+.hot-list span{
+  flex:none;width:18px;height:18px;border-radius:5px;font-size:11.5px;font-weight:800;
+  display:grid;place-items:center;background:var(--panel-alt);color:var(--muted);margin-top:2px;
+}
+.hot-list a:nth-child(1) span{background:var(--green);color:#fff}
+.hot-list a:nth-child(2) span{background:#4f9c73;color:#fff}
+.hot-list a:nth-child(3) span{background:var(--amber-soft);color:var(--amber)}
+.tip-box{
+  background:linear-gradient(170deg,var(--green-deep),#1b5a3a);
+  color:#dcece2;border:0;
+}
+.tip-box h3{color:#fff;border-bottom-color:rgba(255,255,255,.2)}
+.tip-box p{font-size:12.8px;color:#c9e0d2;line-height:1.72}
+.tip-box b{color:#fff}
+
+/* ============ 页尾 ============ */
+.site-footer{
+  margin-top:34px;background:var(--green-deep);color:#c6dbcd;
+  border-top:3px solid var(--green);
+}
+.footer-inner{
+  max-width:var(--maxw);margin:0 auto;padding:34px 24px 20px;
+  display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:28px;
+}
+.footer-brand .brand-name{color:#fff;font-size:16px}
+.footer-brand p{font-size:13px;color:#9dbfab;margin-top:10px;max-width:30em;line-height:1.75}
+.footer-col h4{font-size:13px;color:#fff;letter-spacing:.08em;margin-bottom:10px}
+.footer-col a{display:block;font-size:13px;color:#a8c7b5;padding:3.5px 0}
+.footer-col a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  max-width:var(--maxw);margin:0 auto;padding:14px 24px 26px;
+  border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;
+  font-size:12.2px;color:#8fb29c;
+}
+.footer-bottom p{line-height:1.7}
+
+/* 搜索无结果 */
+.no-result{
+  display:none;padding:14px;border:1px dashed var(--line-strong);border-radius:var(--radius-sm);
+  font-size:13.5px;color:var(--muted);background:var(--panel-alt);margin-top:12px;
+}
+.no-result.show{display:block}
+
+/* ============ 响应式 ============ */
+@media (max-width:1120px){
+  .layout{grid-template-columns:minmax(0,1fr) 264px;gap:22px}
+  .side-left{grid-column:1 / -1;position:static}
+  .side-left .side-card{padding:12px}
+  .channel-list{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .channel-list a{background:var(--panel-alt);border-radius:999px;padding:6px 13px;font-size:13px}
+  .channel-list a em{display:none}
+  .hero-inner{grid-template-columns:1fr;gap:24px}
+  .hero-visual{max-width:520px}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .side-right{position:static;flex-direction:row;flex-wrap:wrap}
+  .side-right .aside-card{flex:1 1 260px}
+  .main-nav{order:3;width:100%;margin-left:0;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}
+  .main-nav a{white-space:nowrap}
+  .header-actions{margin-left:auto}
+  .search-box input{width:110px}
+}
+@media (max-width:740px){
+  :root{--sticky-h:104px}
+  .wrap{padding:0 15px}
+  .site-header{padding:10px 15px;gap:12px}
+  .hero-inner{padding:26px 15px 26px}
+  .section{padding:17px 15px}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+  .compare{grid-template-columns:1fr}
+  .news-item{grid-template-columns:92px minmax(0,1fr);gap:11px}
+  .news-item img{width:92px;height:66px}
+  .feed-item{grid-template-columns:56px minmax(0,1fr);gap:10px}
+  .feed-item .feed-tag{grid-column:2;justify-self:start;margin-top:2px}
+  .comment-grid{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr;padding:26px 15px 16px;gap:22px}
+  .footer-bottom{padding:12px 15px 22px}
+  .hero-meta{gap:16px}
+  .search-box{display:none}
+  .brand-name{font-size:15.5px}
+  .section-head h2{font-size:17px}
+}
+@media (max-width:400px){
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .card-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 + 页头 -->
+<div class="sticky-shell">
+  <div class="notice-bar">
+    <div class="notice-inner">
+      <span class="notice-tag">本周更新</span>
+      <p>冬季档新增 14 条影像档案：呼伦贝尔雪原牧道全 6 集上线，鄱阳湖候鸟越冬监测第 3 期已发布。</p>
+      <a href="#latest">查看更新清单</a>
+    </div>
+  </div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="长满浓密乌黑的芳草视频 首页">
+      <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="芳草视频图形标志">
+        <rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#12452c"/>
+        <path d="M8 34c5-9 9-13 13-13s6 4 9 4 6-3 10-9" fill="none" stroke="#8fd3a9" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M14 34c0-6 2-10 5-12M21 34c0-5 1-8 3-10M28 34c0-4 1-7 3-9" stroke="#dcece0" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <circle cx="34" cy="15" r="4.6" fill="#f0c37a"/>
+        <path d="M31 30.5l6.5 3.8-6.5 3.8z" fill="#ffffff"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">长满浓密乌黑的芳草视频</span>
+        <span class="brand-sub">Grassland &amp; Wetland Archive</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="主题导航">
+      <a href="#overview">生态概览</a>
+      <a href="#featured">精选影像</a>
+      <a href="#latest">最新更新</a>
+      <a href="#category">分类索引</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看路径</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="header-actions">
+      <form class="search-box" role="search" onsubmit="return false;">
+        <label for="site-search" class="sr-only" style="position:absolute;left:-9999px;">搜索影像条目</label>
+        <input id="site-search" type="search" placeholder="搜索条目 / 生境 / 物种" autocomplete="off">
+        <button type="button" id="search-btn">查找</button>
+      </form>
+      <a class="btn-ghost" href="#latest">订阅更新</a>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-eyebrow">自然影像档案 · 季相长期记录</span>
+        <h1 class="hero-title" id="hero-title">长满浓密乌黑的芳草视频</h1>
+        <p class="hero-desc">以草原与湿地为拍摄现场的长期影像档案：从呼伦贝尔返青期到若尔盖泥炭沼泽，从鄱阳湖候鸟越冬到祁连山牧道转场，按生境与季节组织条目，每条影像标注拍摄地、时段与观察对象，方便你按线索逐条追看。</p>
+        <div class="hero-meta">
+          <div><strong>386</strong><span>在架影像条目</span></div>
+          <div><strong>12</strong><span>长期监测点位</span></div>
+          <div><strong>4</strong><span>季相更新批次</span></div>
+          <div><strong>2019—</strong><span>连续记录年份</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#featured">进入精选影像</a>
+          <a class="btn-outline" href="#category">按生境筛选</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 520 380" role="img" aria-label="草原湿地季相影像构图示意">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#cfe7d8"/>
+              <stop offset="1" stop-color="#eff8ef"/>
+            </linearGradient>
+            <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#4e9a6e"/>
+              <stop offset="1" stop-color="#1c5c3b"/>
+            </linearGradient>
+            <linearGradient id="water" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#8fc7d6"/>
+              <stop offset="1" stop-color="#4e93a8"/>
+            </linearGradient>
+          </defs>
+          <rect width="520" height="380" rx="18" fill="url(#sky)"/>
+          <circle cx="404" cy="86" r="38" fill="#f3d6a0" opacity=".92"/>
+          <path d="M0 214c58-30 104-24 152-4s96 22 152-8 116-22 216 10v168H0z" fill="#a9d3b6" opacity=".72"/>
+          <path d="M0 246c62-22 108-14 156 6s100 18 154-10 118-16 210 12v126H0z" fill="url(#ground)"/>
+          <path d="M0 300c70-16 122-6 172 10s104 12 158-14 96-12 190 8v76H0z" fill="url(#water)" opacity=".9"/>
+          <g stroke="#0f3f29" stroke-width="2.2" stroke-linecap="round" opacity=".55">
+            <path d="M64 296c0-18 2-28 6-36M74 296c0-14 1-22 4-28M84 296c0-20 3-30 7-38"/>
+            <path d="M150 300c0-16 2-25 5-32M160 300c0-12 1-19 4-25M170 300c0-18 2-27 6-34"/>
+            <path d="M410 292c0-17 2-26 5-34M420 292c0-13 1-20 4-26M430 292c0-19 3-28 6-36"/>
+          </g>
+          <g fill="#ffffff" opacity=".9">
+            <path d="M232 108c6-9 18-9 23-1 7-5 16 0 15 8h-42c-1-4 1-6 4-7z"/>
+            <path d="M300 142c5-7 15-7 19-1 6-4 13 0 12 7h-35c0-3 1-5 4-6z"/>
+          </g>
+          <g stroke="#245a3f" stroke-width="2" fill="none" stroke-linecap="round" opacity=".8">
+            <path d="M180 168c8-6 16-6 24 0M214 158c7-5 14-5 21 0"/>
+          </g>
+          <rect x="24" y="24" width="122" height="30" rx="15" fill="#12452c" opacity=".88"/>
+          <text x="42" y="44" font-size="13" fill="#e6f3ea" font-family="sans-serif">湿地 · 越冬期</text>
+          <rect x="24" y="62" width="96" height="26" rx="13" fill="#ffffff" opacity=".82"/>
+          <text x="38" y="79" font-size="12" fill="#1c5c3b" font-family="sans-serif">海拔 3,100m</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三栏布局主体 -->
+  <div class="wrap">
+    <div class="layout">
+
+      <!-- 左频道栏 -->
+      <aside class="side-left" aria-label="频道索引">
+        <div class="side-card">
+          <p class="side-title">频道索引</p>
+          <nav class="channel-list" aria-label="频道列表">
+            <a href="#featured" class="is-active">草原季相 <em>96</em></a>
+            <a href="#category">湿地鸟类 <em>74</em></a>
+            <a href="#category">牧区生活 <em>58</em></a>
+            <a href="#category">高原草甸 <em>47</em></a>
+            <a href="#category">河源水系 <em>39</em></a>
+            <a href="#latest">生态修复 <em>32</em></a>
+            <a href="#news">物种观察 <em>28</em></a>
+            <a href="#guide">拍摄手记 <em>22</em></a>
+            <a href="#comments">观众笔记 <em>—</em></a>
+            <a href="#rank">年度榜单 <em>—</em></a>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- 主内容 -->
+      <div class="main-col">
+
+        <!-- 1 主题领域概览 -->
+        <section class="section" id="overview" aria-labelledby="overview-title">
+          <div class="section-head">
+            <h2 id="overview-title">生态影像领域概览 <span>Overview</span></h2>
+          </div>
+          <div class="lead-text">
+            <p>草原与湿地影像大致可分为四个方向：<strong>季相记录</strong>追踪同一机位在返青、盛草、枯黄、覆雪四个阶段的变化；<strong>物种观察</strong>围绕单一物种的繁殖、迁徙与觅食行为展开；<strong>牧区生活</strong>记录转场、打草、剪羊毛等与草地节律绑定的生产活动；<strong>生态修复</strong>则以工程前后对比为叙事主线。四类素材的观看节奏差别很大，季相记录适合连续追看，物种观察适合按季节检索，牧区生活更接近人物纪实。</p>
+            <p>当前值得关注的具体内容包括：呼伦贝尔陈巴尔虎旗雪原牧道、若尔盖花湖泥炭沼泽水位监测、鄱阳湖吴城候鸟保护站的越冬雁鸭计数、祁连山冷龙岭夏季牧场转场，以及黄河首曲玛曲段的草甸退化与围栏恢复对照。这些条目都附带拍摄时段与观察对象，可按生境、季节、物种三条线索交叉查找。</p>
+          </div>
+        </section>
+
+        <!-- 2 精选影像 -->
+        <section class="section" id="featured" aria-labelledby="featured-title">
+          <div class="section-head">
+            <h2 id="featured-title">精选影像条目 <span>Featured</span></h2>
+            <a class="more" href="#latest">全部条目更新</a>
+          </div>
+          <div class="card-grid" id="card-grid">
+            <article class="media-card" data-keywords="呼伦贝尔 雪原 牧道 冬季 转场">
+              <figure>
+                <img src="https://picsum.photos/seed/hulunbeier-xueyuan12/400/300" width="400" height="300" loading="lazy" alt="呼伦贝尔雪原牧道冬季转场影像封面">
+                <span class="badge">季相记录</span>
+              </figure>
+              <div class="media-body">
+                <h3>呼伦贝尔雪原牧道·冬季转场</h3>
+                <p class="desc">跟拍陈巴尔虎旗牧民从冬营地到接羔点的 42 公里雪原牧道，记录牛群踏雪开路的行进节奏与途中饮水点选择。</p>
+                <div class="tag-row"><span class="tag">冬季牧场</span><span class="tag">转场路线</span><span class="tag amber">牧区生活</span></div>
+                <div class="card-foot"><span>全 6 集 · 已完结</span><b>9.1</b></div>
+              </div>
+            </article>
+
+            <article class="media-card" data-keywords="若尔盖 花湖 泥炭 沼泽 水位">
+              <figure>
+                <img src="https://picsum.photos/seed/ruoergai-huahu07/400/300" width="400" height="300" loading="lazy" alt="若尔盖花湖泥炭沼泽水位监测影像封面">
+                <span class="badge">湿地监测</span>
+              </figure>
+              <div class="media-body">
+                <h3>若尔盖花湖泥炭沼泽水位季</h3>
+                <p class="desc">用固定标尺机位记录花湖丰水期与枯水期的水位差，配合苔草根系剖面，说明泥炭层蓄水与放牧强度的关系。</p>
+                <div class="tag-row"><span class="tag">高原湿地</span><span class="tag">泥炭层</span><span class="tag">水位变化</span></div>
+                <div class="card-foot"><span>更新至第 4 期</span><b>8.8</b></div>
+              </div>
+            </article>
+
+            <article class="media-card" data-keywords="鄱阳湖 吴城 候鸟 越冬 雁鸭">
+              <figure>
+                <img src="https://picsum.photos/seed/poyang-wucheng21/400/300" width="400" height="300" loading="lazy" alt="鄱阳湖吴城候鸟越冬雁鸭群影像封面">
+                <span class="badge">物种观察</span>
+              </figure>
+              <div class="media-body">
+                <h3>鄱阳湖吴城越冬雁鸭计数</h3>
+                <p class="desc">保护站同步计数日的完整记录：白鹤、小天鹅与豆雁在碟形湖的分布差异，以及水位下降后取食区的推移过程。</p>
+                <div class="tag-row"><span class="tag">候鸟越冬</span><span class="tag">白鹤</span><span class="tag amber">同步计数</span></div>
+                <div class="card-foot"><span>第 3 期 · 12 月</span><b>9.3</b></div>
+              </div>
+            </article>
+
+            <article class="media-card" data-keywords="祁连山 冷龙岭 夏季牧场 转场">
+              <figure>
+                <img src="https://picsum.photos/seed/qilian-lenglong33/400/300" width="400" height="300" loading="lazy" alt="祁连山冷龙岭夏季牧场转场影像封面">
+                <span class="badge">牧区生活</span>
+              </figure>
+              <div class="media-body">
+                <h3>祁连山冷龙岭夏季牧场转场</h3>
+                <p class="desc">从海拔 2600 米冬场到 3400 米夏场的四天行程，记录畜群在灌丛带与高山草甸之间的采食偏好变化。</p>
+                <div class="tag-row"><span class="tag">高山草甸</span><span class="tag">垂直转场</span><span class="tag">放牧节律</span></div>
+                <div class="card-foot"><span>全 4 集 · 已完结</span><b>8.7</b></div>
+              </div>
+            </article>
+
+            <article class="media-card" data-keywords="玛曲 黄河首曲 草甸 退化 围栏">
+              <figure>
+                <img src="https://picsum.photos/seed/maqu-shouqu45/400/300" width="400" height="300" loading="lazy" alt="黄河首曲玛曲草甸退化对照影像封面">
+                <span class="badge">生态修复</span>
+              </figure>
+              <div class="media-body">
+                <h3>玛曲黄河首曲草甸恢复对照</h3>
+                <p class="desc">同一坡面在围栏封育第三年的植被盖度对比，用固定样方与无人机正射影像说明黑土滩斑块的收缩速度。</p>
+                <div class="tag-row"><span class="tag">黑土滩</span><span class="tag">围栏封育</span><span class="tag amber">样方对比</span></div>
+                <div class="card-foot"><span>更新至第 5 期</span><b>8.5</b></div>
+              </div>
+            </article>
+
+            <article class="media-card" data-keywords="锡林郭勒 打草 秋季 草捆">
+              <figure>
+                <img src="https://picsum.photos/seed/xilinguole-dacao18/400/300" width="400" height="300" loading="lazy" alt="锡林郭勒秋季打草与草捆归堆影像封面">
+                <span class="badge">季相记录</span>
+              </figure>
+              <div class="media-body">
+                <h3>锡林郭勒秋季打草与留茬高度</h3>
+                <p class="desc">记录打草机作业时的留茬设定、草捆归堆与运输路线，解释留茬高度对次年返青速度的实际影响。</p>
+                <div class="tag-row"><span class="tag">打草季</span><span class="tag">留茬管理</span><span class="tag">典型草原</span></div>
+                <div class="card-foot"><span>全 3 集 · 已完结</span><b>8.4</b></div>
+              </div>
+            </article>
+
+            <article class="media-card" data-keywords="三江源 河源 水系 冻土">
+              <figure>
+                <img src="https://picsum.photos/seed/sanjiang-heyuan52/400/300" width="400" height="300" loading="lazy" alt="三江源河源水系冻土融区影像封面">
+                <span class="badge">河源水系</span>
+              </figure>
+              <div class="media-body">
+                <h3>三江源河源水系与冻土融区</h3>
+                <p class="desc">沿沱沱河上游拍摄热融滑塌形成的裸露坡面，配合地下冰剖面，说明冻土退化对河源径流的间接作用。</p>
+                <div class="tag-row"><span class="tag">多年冻土</span><span class="tag">热融滑塌</span><span class="tag">径流</span></div>
+                <div class="card-foot"><span>全 5 集 · 已完结</span><b>8.9</b></div>
+              </div>
+            </article>
+
+            <article class="media-card" data-keywords="扎龙 芦苇 湿地 丹顶鹤 繁殖">
+              <figure>
+                <img src="https://picsum.photos/seed/zhalong-luwei29/400/300" width="400" height="300" loading="lazy" alt="扎龙芦苇湿地丹顶鹤繁殖期影像封面">
+                <span class="badge">物种观察</span>
+              </figure>
+              <div class="media-body">
+                <h3>扎龙芦苇湿地丹顶鹤繁殖期</h3>
+                <p class="desc">从求偶舞到雏鸟出壳的完整周期，重点记录巢址选择与芦苇收割时间之间的冲突，以及保护站的协调方式。</p>
+                <div class="tag-row"><span class="tag">丹顶鹤</span><span class="tag">芦苇湿地</span><span class="tag amber">繁殖期</span></div>
+                <div class="card-foot"><span>更新至第 7 期</span><b>9.0</b></div>
+              </div>
+            </article>
+
+            <article class="media-card" data-keywords="乌珠穆沁 剪羊毛 牧户 夏季">
+              <figure>
+                <img src="https://picsum.photos/seed/wuzhumuqin-jianyang64/400/300" width="400" height="300" loading="lazy" alt="乌珠穆沁牧户夏季剪羊毛影像封面">
+                <span class="badge">牧区生活</span>
+              </figure>
+              <div class="media-body">
+                <h3>乌珠穆沁牧户夏季剪羊毛</h3>
+                <p class="desc">一天内完成 300 余只羊的剪毛作业，记录抓羊、保定、分级归群的分工流程，以及羊毛含水率对收购价的影响。</p>
+                <div class="tag-row"><span class="tag">剪羊毛</span><span class="tag">牧户协作</span><span class="tag">羊毛分级</span></div>
+                <div class="card-foot"><span>单集 · 46 分钟</span><b>8.3</b></div>
+              </div>
+            </article>
+
+            <article class="media-card" data-keywords="纳帕海 高原 湖泊 黑颈鹤">
+              <figure>
+                <img src="https://picsum.photos/seed/napahai-heijinghe37/400/300" width="400" height="300" loading="lazy" alt="纳帕海高原湖泊黑颈鹤越冬影像封面">
+                <span class="badge">物种观察</span>
+              </figure>
+              <div class="media-body">
+                <h3>纳帕海黑颈鹤越冬与农地夜栖</h3>
+                <p class="desc">记录黑颈鹤白天在沼泽取食、夜间进入农田夜栖的往返路径，讨论水位管理与农事活动的时间错位问题。</p>
+                <div class="tag-row"><span class="tag">黑颈鹤</span><span class="tag">高原湖泊</span><span class="tag">夜栖地</span></div>
+                <div class="card-foot"><span>更新至第 2 期</span><b>8.6</b></div>
+              </div>
+            </article>
+
+            <article class="media-card" data-keywords="库布其 沙地 固沙 植被 恢复">
+              <figure>
+                <img src="https://picsum.photos/seed/kubuqi-gusha41/400/300" width="400" height="300" loading="lazy" alt="库布其沙地固沙植被恢复影像封面">
+                <span class="badge">生态修复</span>
+              </figure>
+              <div class="media-body">
+                <h3>库布其沙地固沙植被恢复</h3>
+                <p class="desc">沙障铺设与沙柳扦插的施工顺序记录，用三年间隔影像展示丘间低地植被盖度从 8% 到 31% 的变化。</p>
+                <div class="tag-row"><span class="tag">沙障</span><span class="tag">沙柳扦插</span><span class="tag amber">盖度变化</span></div>
+                <div class="card-foot"><span>全 4 集 · 已完结</span><b>8.2</b></div>
+              </div>
+            </article>
+
+            <article class="media-card" data-keywords="草甸 花期 物候 返青 盛草">
+              <figure>
+                <img src="https://picsum.photos/seed/caodian-wuhou55/400/300" width="400" height="300" loading="lazy" alt="草甸物候花期与返青期影像封面">
+                <span class="badge">季相记录</span>
+              </figure>
+              <div class="media-body">
+                <h3>草甸物候·返青到盛草 90 天</h3>
+                <p class="desc">同一机位每天定时拍摄的延时合成，标出羊草、针茅与线叶菊的开花峰值，便于对照年度物候偏移。</p>
+                <div class="tag-row"><span class="tag">物候</span><span class="tag">返青期</span><span class="tag">延时合成</span></div>
+                <div class="card-foot"><span>单集 · 38 分钟</span><b>8.9</b></div>
+              </div>
+            </article>
+          </div>
+          <p class="no-result" id="no-result">没有匹配的影像条目，试试“湿地”“转场”“丹顶鹤”或“修复”。</p>
+        </section>
+
+        <!-- 3 最新更新 -->
+        <section class="section" id="latest" aria-labelledby="latest-title">
+          <div class="section-head">
+            <h2 id="latest-title">最新更新与上线动态 <span>Updates</span></h2>
+          </div>
+          <ul class="feed-list">
+            <li class="feed-item"><span class="feed-time">12-03</span><div><h4>呼伦贝尔雪原牧道·第 6 集上线</h4><p>接羔点搭建完成，画面记录了夜间保温棚的草帘加挂过程。</p></div><span class="feed-tag">季相记录</span></li>
+            <li class="feed-item"><span class="feed-time">12-02</span><div><h4>鄱阳湖吴城越冬雁鸭计数第 3 期发布</h4><p>本期同步计数覆盖 5 个碟形湖，白鹤记录到 218 只。</p></div><span class="feed-tag">物种观察</span></li>
+            <li class="feed-item"><span class="feed-time">12-01</span><div><h4>若尔盖花湖水位标尺完成冬季校准</h4><p>新增冻融期读数说明，修正了枯水期基准线。</p></div><span class="feed-tag">湿地监测</span></li>
+            <li class="feed-item"><span class="feed-time">11-29</span><div><h4>扎龙芦苇湿地第 7 期更新</h4><p>补入收割延后与巢址保留的协调记录，附收割作业时间表。</p></div><span class="feed-tag">物种观察</span></li>
+            <li class="feed-item"><span class="feed-time">11-27</span><div><h4>玛曲草甸恢复对照第 5 期发布</h4><p>围栏封育第三年样方数据上线，黑土滩斑块收缩 12%。</p></div><span class="feed-tag">生态修复</span></li>
+            <li class="feed-item"><span class="feed-time">11-25</span><div><h4>纳帕海黑颈鹤第 2 期上线</h4><p>首次记录到夜栖农田转移，附夜间红外机位片段。</p></div><span class="feed-tag">物种观察</span></li>
+            <li class="feed-item"><span class="feed-time">11-22</span><div><h4>三江源河源水系新增冻土剖面章节</h4><p>沱沱河上游热融滑塌坡面的地下冰剖面已补入第 5 集。</p></div><span class="feed-tag">河源水系</span></li>
+            <li class="feed-item"><span class="feed-time">11-20</span><div><h4>锡林郭勒打草季条目完成字幕校对</h4><p>留茬高度与次年返青的对照说明已重新标注时间码。</p></div><span class="feed-tag">季相记录</span></li>
+            <li class="feed-item"><span class="feed-time">11-18</span><div><h4>库布其固沙条目开放分集观看</h4><p>原单集拆分为沙障、扦插、灌溉、验收四段。</p></div><span class="feed-tag">生态修复</span></li>
+            <li class="feed-item"><span class="feed-time">11-15</span><div><h4>草甸物候延时条目新增年度对照</h4><p>补入 2021 与 2025 年返青日差值的并列画面。</p></div><span class="feed-tag">季相记录</span></li>
+            <li class="feed-item"><span class="feed-time">11-12</span><div><h4>乌珠穆沁剪羊毛条目上线高清版本</h4><p>羊毛分级环节新增近景机位，便于看清纤维长度判断。</p></div><span class="feed-tag">牧区生活</span></li>
+            <li class="feed-item"><span class="feed-time">11-09</span><div><h4>祁连山冷龙岭转场条目补充路线图</h4><p>新增海拔剖面与每日行进距离标注。</p></div><span class="feed-tag">牧区生活</span></li>
+          </ul>
+        </section>
+
+        <!-- 4 分类入口 -->
+        <section class="section" id="category" aria-labelledby="category-title">
+          <div class="section-head">
+            <h2 id="category-title">按生境与题材查找 <span>Categories</span></h2>
+          </div>
+          <div class="cat-grid">
+            <a class="cat-item" href="#featured"><strong>典型草原</strong><span>锡林郭勒、呼伦贝尔的返青与打草记录</span></a>
+            <a class="cat-item" href="#featured"><strong>高原草甸</strong><span>祁连山、玛曲的垂直转场与退化斑块</span></a>
+            <a class="cat-item" href="#featured"><strong>泥炭沼泽</strong><span>若尔盖花湖水位与苔草根系观察</span></a>
+            <a class="cat-item" href="#featured"><strong>湖泊湿地</strong><span>鄱阳湖、纳帕海的越冬水鸟分布</span></a>
+            <a class="cat-item" href="#featured"><strong>河源水系</strong><span>三江源冻土融区与径流变化</span></a>
+            <a class="cat-item" href="#featured"><strong>沙地植被</strong><span>库布其沙障、沙柳与盖度恢复</span></a>
+            <a class="cat-item" href="#featured"><strong>牧区生活</strong><span>转场、剪羊毛、草捆归堆等生产节律</span></a>
+            <a class="cat-item" href="#guide"><strong>拍摄手记</strong><span>机位设置、延时合成与长期蹲守方法</span></a>
+          </div>
+        </section>
+
+        <!-- 5 深度解析 -->
+        <section class="section deep" id="deep" aria-labelledby="deep-title">
+          <div class="section-head">
+            <h2 id="deep-title">季相记录与物种观察的差异 <span>In Depth</span></h2>
+          </div>
+          <p>同样以草地为背景，季相记录和物种观察在拍摄目的、叙事结构和判断标准上差别很大。前者关心“同一地点随时间怎么变”，后者关心“某个物种在特定阶段做了什么”。混淆两类内容，容易在看片时把偶然事件当成规律。</p>
+
+          <h3>季相记录：以固定机位换取可比性</h3>
+          <p>季相类条目通常要求机位、焦段、拍摄时刻保持一致，否则画面差异无法归因于植被变化。判断一条季相影像是否可靠，可以看它是否标注了拍摄日期、时段与天气，是否提供了同一机位的连续对照。</p>
+          <ul class="dotted">
+            <li>返青期条目应给出明确起始日，并说明判定依据（如盖度达到 30%）。</li>
+            <li>打草季条目需标注留茬高度，否则无法解释次年长势差异。</li>
+            <li>物候延时条目应说明合成帧率与缺帧处理方式。</li>
+          </ul>
+
+          <h3>物种观察：以行为链替代时间轴</h3>
+          <p>物种观察类内容按行为阶段组织：求偶、筑巢、育雏、集群、迁徙。以丹顶鹤繁殖期为例，巢址选择往往比育雏画面更能说明问题，因为它直接关联水位与人为干扰。观看时可优先找“巢址—水位—收割时间”三者同时出现的段落。</p>
+          <ul class="dotted">
+            <li>越冬雁鸭类关注取食区与夜栖地的距离，距离缩短通常意味着干扰增加。</li>
+            <li>黑颈鹤条目应区分白天沼泽取食与夜间农田夜栖，两者管理主体不同。</li>
+            <li>同步计数类条目需注明计数方法与覆盖范围，避免把单点数据当作全湖数量。</li>
+          </ul>
+
+          <h3>生态修复：以对照而非单点结果为准</h3>
+          <p>修复类影像最容易出现的问题是只呈现成功样方。较可信的做法是同时给出围栏内外、治理前后、不同坡位的对照，并说明监测年限。玛曲与库布其两条目都采用固定样方加无人机正射的方式，便于核对盖度数值。</p>
+        </section>
+
+        <!-- 6 观看路径 -->
+        <section class="section" id="guide" aria-labelledby="guide-title">
+          <div class="section-head">
+            <h2 id="guide-title">观看顺序与判断依据 <span>Guide</span></h2>
+          </div>
+          <p class="lead-text" style="margin-bottom:14px;">第一次接触这类影像，建议按“先建立空间感，再追行为链，最后看修复对照”的顺序推进，避免一上来就陷入单集细节。</p>
+          <div class="steps">
+            <div class="step"><div><h4>先看一条完整的季相记录</h4><p>推荐《草甸物候·返青到盛草 90 天》，用 38 分钟建立对草地一年节律的基本印象，后续看其他条目时更容易定位季节。</p></div></div>
+            <div class="step"><div><h4>再挑一个物种跟完整周期</h4><p>《扎龙芦苇湿地丹顶鹤繁殖期》从求偶到出壳结构完整，适合作为行为链的参照样本。</p></div></div>
+            <div class="step"><div><h4>接着看牧区生活条目</h4><p>转场与打草决定了草地的实际利用方式，理解生产节律后再看植被变化，因果链会更清楚。</p></div></div>
+            <div class="step"><div><h4>最后进入修复对照类内容</h4><p>玛曲与库布其两条目都带数值，适合在已有季节与利用认知的基础上判断治理效果。</p></div></div>
+          </div>
+          <div class="compare" style="margin-top:16px;">
+            <div class="compare-panel">
+              <h4>适合连续追看</h4>
+              <ul>
+                <li>呼伦贝尔雪原牧道（6 集）</li>
+                <li>三江源河源水系（5 集）</li>
+                <li>祁连山冷龙岭转场（4 集）</li>
+              </ul>
+            </div>
+            <div class="compare-panel">
+              <h4>适合单集切入</h4>
+              <ul>
+                <li>乌珠穆沁剪羊毛（单集）</li>
+                <li>草甸物候 90 天（单集）</li>
+                <li>鄱阳湖雁鸭计数（按期）</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7 FAQ -->
+        <section class="section" id="faq" aria-labelledby="faq-title">
+          <div class="section-head">
+            <h2 id="faq-title">常见问题 <span>FAQ</span></h2>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>季相记录类影像一般多久更新一次？</summary>
+              <div class="faq-answer">按季节节点更新，通常一年四批：返青期（4—5 月）、盛草期（7—8 月）、枯黄期（9—10 月）、覆雪期（11—12 月）。同一机位的对照条目会集中在节点后两周内上线。</div>
+            </details>
+            <details>
+              <summary>季相记录和物种观察有什么区别？</summary>
+              <div class="faq-answer">季相记录以固定机位追踪同一地点的植被与水文变化，强调可比性；物种观察围绕单一物种的行为阶段组织，强调行为链完整。前者看变化速度，后者看行为因果。</div>
+            </details>
+            <details>
+              <summary>第一次接触从哪一条开始看比较好？</summary>
+              <div class="faq-answer">建议从《草甸物候·返青到盛草 90 天》入手，单集 38 分钟，能快速建立季节节律；随后接《扎龙芦苇湿地丹顶鹤繁殖期》，理解行为观察的叙事方式。</div>
+            </details>
+            <details>
+              <summary>越冬候鸟计数类条目的数据怎么理解？</summary>
+              <div class="faq-answer">同步计数是在同一时段对多个碟形湖分区统计后汇总，需注意覆盖范围与计数方法。单点数据不能直接当作全湖数量，条目中标注的覆盖湖数与时段是关键前提。</div>
+            </details>
+            <details>
+              <summary>草甸退化与生态修复类影像的评判标准通常是什么？</summary>
+              <div class="faq-answer">主要看植被盖度、黑土滩斑块面积、物种丰富度三项，并要求有围栏内外或治理前后的同期对照。只给单点结果的条目参考价值有限。</div>
+            </details>
+            <details>
+              <summary>打草留茬高度为什么会影响第二年返青？</summary>
+              <div class="faq-answer">留茬过低会削弱冬季积雪捕获与根系保护，春季地温回升变慢，返青相应推迟。锡林郭勒条目中对比了 5 厘米与 10 厘米两种留茬的次年返青日差异。</div>
+            </details>
+            <details>
+              <summary>牧区生活类内容算自然影像吗？</summary>
+              <div class="faq-answer">算。转场、打草、剪羊毛等活动直接决定草地的利用强度与时间分布，是理解植被变化的重要背景，因此与季相记录并列收录。</div>
+            </details>
+          </div>
+        </section>
+
+        <!-- 8 用户评论 -->
+        <section class="section" id="comments" aria-labelledby="comments-title">
+          <div class="section-head">
+            <h2 id="comments-title">观众笔记 <span>Comments</span></h2>
+          </div>
+          <div class="comment-grid">
+            <div class="comment"><div class="comment-top"><span class="avatar">青</span><b>青草与风</b><time>12-03</time></div><p>雪原牧道第 6 集的夜间保温棚那段拍得很实在，草帘加挂的顺序一看就是常年干活的人。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">鹤</span><b>鹤影北归</b><time>12-02</time></div><p>吴城计数第 3 期把 5 个碟形湖分开统计，这点比笼统报一个总数靠谱多了。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">泥</span><b>泥炭层观察者</b><time>12-02</time></div><p>花湖水位标尺冬季校准那条更新很及时，之前枯水期基准线确实看着别扭。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">扎</span><b>扎龙芦苇荡</b><time>12-01</time></div><p>丹顶鹤繁殖期第 7 期讲收割延后，终于把保护站和收割队的协调过程说清楚了。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">玛</span><b>玛曲坡上</b><time>11-30</time></div><p>围栏封育第三年盖度数据出来了，12% 的收缩速度比我想的慢，但至少是连续监测。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">纳</span><b>纳帕海清晨</b><time>11-29</time></div><p>黑颈鹤夜栖农田那段红外画面有点糊，不过能看出转移路径，已经很难得。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">沱</span><b>沱沱河边</b><time>11-28</time></div><p>三江源那集的热融滑塌剖面讲得偏专业，第一次看需要暂停消化一下。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">锡</span><b>锡林打草人</b><time>11-26</time></div><p>留茬高度那段有对照，5 厘米和 10 厘米的返青差确实存在，牧户之间也常争论这个。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">库</span><b>库布其沙柳</b><time>11-24</time></div><p>拆成四段之后好找多了，沙障铺设那段我反复看了两遍。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">物</span><b>物候延时</b><time>11-22</time></div><p>草甸物候加了 2021 与 2025 的返青日对照，这个横向比较比单年延时有意思。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">剪</span><b>剪羊毛的夏天</b><time>11-20</time></div><p>乌珠穆沁那条高清版把纤维长度判断拍清楚了，之前一直好奇收购价怎么分档。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">祁</span><b>祁连山下</b><time>11-18</time></div><p>冷龙岭转场补的路线图很实用，海拔剖面一放就知道为什么第一天走得慢。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">高</span><b>高原草甸客</b><time>11-16</time></div><p>整体节奏偏慢，喜欢快节奏的可能不适应，但胜在信息密度稳定，没有硬凑时长。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">雁</span><b>雁鸭计数员</b><time>11-14</time></div><p>希望以后能把每期计数的天气条件也标上，风向对统计结果影响不小。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">黑</span><b>黑土滩记录</b><time>11-11</time></div><p>玛曲的样方对比如果能给出原始坐标就更好了，方便和公开监测数据对上。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">针</span><b>针茅与羊草</b><time>11-08</time></div><p>物候那集标注了开花峰值，对做草地调查的人挺有用，可以直接当参照。</p></div>
+          </div>
+        </section>
+
+        <!-- 9 相关资讯 -->
+        <section class="section" id="news" aria-labelledby="news-title">
+          <div class="section-head">
+            <h2 id="news-title">相关资讯 <span>News</span></h2>
+          </div>
+          <div class="news-list">
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/news-yueDong02/600/400" width="600" height="400" loading="lazy" alt="鄱阳湖越冬候鸟同步调查资讯配图">
+              <div>
+                <h4>鄱阳湖越冬候鸟同步调查启动，覆盖 18 个碟形湖</h4>
+                <p class="date">2026-12-02</p>
+                <p>本轮调查新增水位与取食区距离记录，白鹤、小天鹅分布点位将并入影像档案索引。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/news-ruoergai11/600/400" width="600" height="400" loading="lazy" alt="若尔盖泥炭沼泽水位监测资讯配图">
+              <div>
+                <h4>若尔盖泥炭沼泽冬季水位监测方案调整</h4>
+                <p class="date">2026-11-28</p>
+                <p>冻融期读数改为每日两次，枯水期基准线重新核定，历史数据同步回溯修订。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/news-zhalong08/600/400" width="600" height="400" loading="lazy" alt="扎龙芦苇湿地收割与巢址保护资讯配图">
+              <div>
+                <h4>扎龙芦苇收割时间与巢址保护协调规则更新</h4>
+                <p class="date">2026-11-25</p>
+                <p>核心繁殖区收割推迟至雏鸟离巢后，外围区域保留条带状未割芦苇作为缓冲。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/news-maqu15/600/400" width="600" height="400" loading="lazy" alt="玛曲草甸围栏封育样方数据资讯配图">
+              <div>
+                <h4>玛曲围栏封育第三年样方数据公开</h4>
+                <p class="date">2026-11-21</p>
+                <p>黑土滩斑块面积较封育前收缩 12%，植被盖度提升至 61%，数据已并入对照条目。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/news-napahai04/600/400" width="600" height="400" loading="lazy" alt="纳帕海黑颈鹤夜栖农田资讯配图">
+              <div>
+                <h4>纳帕海黑颈鹤夜栖农田范围扩大引关注</h4>
+                <p class="date">2026-11-17</p>
+                <p>夜栖点向农地一侧推移约 1.2 公里，社区开始试行夜间减少农机作业的约定。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/news-kubuqi19/600/400" width="600" height="400" loading="lazy" alt="库布其沙障与沙柳扦插资讯配图">
+              <div>
+                <h4>库布其沙障铺设工艺改良，扦插成活率提升</h4>
+                <p class="date">2026-11-12</p>
+                <p>低立式沙障替代部分高立式结构，沙柳扦插深度调整为 45 厘米，成活率提高约 9 个百分点。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 10 相关推荐 -->
+        <section class="section" id="reco" aria-labelledby="reco-title">
+          <div class="section-head">
+            <h2 id="reco-title">延伸方向索引 <span>Related</span></h2>
+          </div>
+          <div class="reco-tags">
+            <a href="#featured">高寒沼泽湿地水位观测</a>
+            <a href="#featured">牧道与饮水点选择</a>
+            <a href="#featured">芦苇湿地巢址保护</a>
+            <a href="#featured">多年冻土热融滑塌</a>
+            <a href="#featured">沙障类型与固沙效率</a>
+            <a href="#featured">羊毛分级与收购标准</a>
+            <a href="#guide">固定机位延时合成方法</a>
+            <a href="#news">候鸟同步计数方法说明</a>
+          </div>
+        </section>
+
+        <!-- 11 年度榜单 -->
+        <section class="section" id="rank" aria-labelledby="rank-title">
+          <div class="section-head">
+            <h2 id="rank-title">年度观看榜单 <span>Ranking</span></h2>
+          </div>
+          <div class="rank-list">
+            <div class="rank-item"><span class="rank-no">01</span><div><h4>鄱阳湖吴城越冬雁鸭计数</h4><small>物种观察 · 第 3 期</small></div><div class="rank-bar"><i style="width:96%"></i></div></div>
+            <div class="rank-item"><span class="rank-no">02</span><div><h4>呼伦贝尔雪原牧道·冬季转场</h4><small>季相记录 · 全 6 集</small></div><div class="rank-bar"><i style="width:91%"></i></div></div>
+            <div class="rank-item"><span class="rank-no">03</span><div><h4>扎龙芦苇湿地丹顶鹤繁殖期</h4><small>物种观察 · 第 7 期</small></div><div class="rank-bar"><i style="width:88%"></i></div></div>
+            <div class="rank-item"><span class="rank-no">04</span><div><h4>草甸物候·返青到盛草 90 天</h4><small>季相记录 · 单集</small></div><div class="rank-bar"><i style="width:84%"></i></div></div>
+            <div class="rank-item"><span class="rank-no">05</span><div><h4>三江源河源水系与冻土融区</h4><small>河源水系 · 全 5 集</small></div><div class="rank-bar"><i style="width:79%"></i></div></div>
+            <div class="rank-item"><span class="rank-no">06</span><div><h4>若尔盖花湖泥炭沼泽水位季</h4><small>湿地监测 · 第 4 期</small></div><div class="rank-bar"><i style="width:74%"></i></div></div>
+            <div class="rank-item"><span class="rank-no">07</span><div><h4>祁连山冷龙岭夏季牧场转场</h4><small>牧区生活 · 全 4 集</small></div><div class="rank-bar"><i style="width:69%"></i></div></div>
+            <div class="rank-item"><span class="rank-no">08</span><div><h4>玛曲黄河首曲草甸恢复对照</h4><small>生态修复 · 第 5 期</small></div><div class="rank-bar"><i style="width:63%"></i></div></div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 右辅助栏 -->
+      <aside class="side-right" aria-label="辅助信息">
+        <div class="aside-card">
+          <h3>本页目录</h3>
+          <nav class="toc-list" aria-label="页内目录">
+            <a href="#overview">生态影像领域概览</a>
+            <a href="#featured">精选影像条目</a>
+            <a href="#latest">最新更新与上线动态</a>
+            <a href="#category">按生境与题材查找</a>
+            <a href="#deep">季相记录与物种观察差异</a>
+            <a href="#guide">观看顺序与判断依据</a>
+            <a href="#faq">常见问题</a>
+            <a href="#comments">观众笔记</a>
+            <a href="#news">相关资讯</a>
+            <a href="#rank">年度观看榜单</a>
+          </nav>
+        </div>
+        <div class="aside-card">
+          <h3>近期热搜条目</h3>
+          <div class="hot-list">
+            <a href="#featured"><span>1</span>呼伦贝尔雪原牧道转场</a>
+            <a href="#featured"><span>2</span>吴城越冬雁鸭同步计数</a>
+            <a href="#featured"><span>3</span>扎龙丹顶鹤巢址保护</a>
+            <a href="#featured"><span>4</span>玛曲黑土滩围栏封育</a>
+            <a href="#featured"><span>5</span>若尔盖泥炭层水位</a>
+            <a href="#featured"><span>6</span>库布其沙障扦插成活率</a>
+            <a href="#featured"><span>7</span>纳帕海黑颈鹤夜栖</a>
+            <a href="#featured"><span>8</span>锡林郭勒打草留茬</a>
+          </div>
+        </div>
+        <div class="aside-card tip-box">
+          <h3>观看提示</h3>
+          <p>季相记录类条目建议按季节顺序观看，先看返青再看覆雪，<b>空间感建立后再进入物种观察</b>，行为链的因果关系更容易理解。</p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</main>
+
+<!-- 页尾 -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-name">长满浓密乌黑的芳草视频</span>
+      <p>以草原、湿地与河源为拍摄现场的长期影像档案，按季相与生境组织条目，记录植被、水文与牧区生产节律的变化。</p>
+    </div>
+    <div class="footer-col">
+      <h4>影像频道</h4>
+      <a href="#featured">草原季相</a>
+      <a href="#category">湿地鸟类</a>
+      <a href="#category">牧区生活</a>
+      <a href="#category">高原草甸</a>
+      <a href="#category">河源水系</a>
+    </div>
+    <div class="footer-col">
+      <h4>阅读与参考</h4>
+      <a href="#overview">领域概览</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看路径</a>
+      <a href="#faq">常见问题</a>
+      <a href="#rank">年度榜单</a>
+    </div>
+    <div class="footer-col">
+      <h4>社区</h4>
+      <a href="#comments">观众笔记</a>
+      <a href="#news">相关资讯</a>
+      <a href="#latest">更新动态</a>
+      <a href="#reco">延伸索引</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>影像条目中的拍摄地、时段与观察对象均按档案标注；条目热度与评分为社区观看数据汇总，随更新批次调整。</p>
+    <p>© 2019—2026 长满浓密乌黑的芳草视频 · 自然影像档案</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('site-search');
+  var btn = document.getElementById('search-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#card-grid .media-card'));
+  var noResult = document.getElementById('no-result');
+
+  function doSearch(){
+    var q = (input.value || '').trim().toLowerCase();
+    if(!q){
+      cards.forEach(function(c){ c.style.display = ''; });
+      noResult.classList.remove('show');
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(c){
+      var hay = (c.textContent + ' ' + (c.getAttribute('data-keywords') || '')).toLowerCase();
+      var ok = hay.indexOf(q) !== -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) hit++;
+    });
+    noResult.classList.toggle('show', hit === 0);
+  }
+
+  if(btn){ btn.addEventListener('click', doSearch); }
+  if(input){
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    input.addEventListener('input', function(){
+      if(!input.value.trim()){ doSearch(); }
+    });
+  }
+
+  // 频道高亮跟随滚动位置
+  var channelLinks = Array.prototype.slice.call(document.querySelectorAll('.channel-list a'));
+  var targets = channelLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var i = targets.indexOf(en.target);
+          if(i > -1){
+            channelLinks.forEach(function(l){ l.classList.remove('is-active'); });
+            channelLinks[i].classList.add('is-active');
+          }
+        }
+      });
+    }, { rootMargin: '-120px 0px -65% 0px', threshold: 0 });
+    targets.forEach(function(t){ if(t) io.observe(t); });
+  }
+})();
+</script>
+</body>
+  </html>
